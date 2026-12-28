@@ -113,7 +113,7 @@ repos:
         files: ^docs/src/content/docs/.+\.mdx?$
 
   - repo: https://github.com/editorconfig-checker/editorconfig-checker
-    rev: 0adfdb012938ada0cf563a40f2fceaf9466290ca # frozen: v4.0.2
+    rev: 1cfc846511d1d668aad20a2268f41fabb576d2ee # frozen: v4.1.0
     hooks:
       - id: editorconfig-checker
 
